@@ -1,0 +1,17 @@
+{
+	"name": "nest-bash-handoff-probe",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"probe": "node --test handoff.test.ts"
+	},
+	"dependencies": {
+		"@earendil-works/chord": "1.5.2",
+		"@earendil-works/pi-ai": "1.5.2",
+		"@earendil-works/pi-durable": "1.5.2",
+		"@earendil-works/pi-schema": "1.5.2"
+	},
+	"engines": {
+		"node": ">=24"
+	}
+}

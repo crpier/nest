@@ -1,0 +1,42 @@
+{
+	"name": "nest",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"check": "tsc --noEmit && npm run web:check && npm run lint && npm run format:check",
+		"lint": "oxlint .",
+		"format": "oxfmt --write",
+		"format:check": "oxfmt --check",
+		"test:daemon": "node --test test/daemon.test.ts",
+		"web:dev": "vite web --config web/vite.config.ts",
+		"web:build": "vite build web --config web/vite.config.ts",
+		"web:check": "tsc -p web/tsconfig.json",
+		"test:web": "node --test web/test/*.test.ts"
+	},
+	"dependencies": {
+		"@earendil-works/chord": "1.5.2",
+		"@earendil-works/pi-ai": "1.5.2",
+		"@earendil-works/pi-codemode": "1.5.2",
+		"@earendil-works/pi-durable": "1.5.2",
+		"@earendil-works/pi-schema": "1.5.2",
+		"@modelcontextprotocol/sdk": "1.32.2",
+		"dompurify": "3.5.0",
+		"lucide-solid": "0.577.0",
+		"marked": "18.3.0",
+		"solid-js": "1.9.20"
+	},
+	"devDependencies": {
+		"@cloudflare/oxlint-config": "0.2.0",
+		"@types/node": "24.19.2",
+		"oxfmt": "0.80.0",
+		"oxlint": "1.95.0",
+		"playwright-core": "1.65.1",
+		"tsrs": "7.1.0-beta.tsrs5",
+		"typescript": "5.9.3",
+		"vite": "8.4.0",
+		"vite-plugin-solid": "2.11.17"
+	},
+	"engines": {
+		"node": ">=24"
+	}
+}

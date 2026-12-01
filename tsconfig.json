@@ -1,0 +1,13 @@
+{
+	"compilerOptions": {
+		"target": "ES2024",
+		"module": "NodeNext",
+		"allowImportingTsExtensions": true,
+		"erasableSyntaxOnly": true,
+		"strict": true,
+		"skipLibCheck": true,
+		"noEmit": true,
+		"types": ["node"]
+	},
+	"include": ["oxlint.config.ts", "src/**/*.ts", "test/**/*.ts", "experiments/**/*.ts"]
+}
